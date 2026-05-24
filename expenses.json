@@ -1,0 +1,20 @@
+[
+    {
+        "description": "Lunch at cafe",
+        "amount": 150.0,
+        "category": "Food",
+        "date": "2026-05-21"
+    },
+    {
+        "description": "Bus Ticket",
+        "amount": 50.0,
+        "category": "Travel",
+        "date": "2026-05-21"
+    },
+    {
+        "description": "Python Book",
+        "amount": 300.0,
+        "category": "Education",
+        "date": "2026-05-21"
+    }
+]
